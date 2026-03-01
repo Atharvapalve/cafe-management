@@ -1,0 +1,45 @@
+{
+  "name": "cafe-management-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "DISABLE_ESLINT_PLUGIN=true next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.6",
+    "@radix-ui/react-select": "^2.1.6",
+    "@radix-ui/react-slot": "^1.1.2",
+    "@tailwindcss/forms": "^0.5.10",
+    "class-variance-authority": "^0.6.1",
+    "clsx": "^1.2.1",
+    "date-fns": "^4.1.0",
+    "grep": "^0.1.0",
+    "lucide-react": "^0.244.0",
+    "next": "^15.3.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-hot-toast": "^2.5.2",
+    "recharts": "^2.15.2",
+    "socket.io-client": "^4.8.1",
+    "sonner": "^2.0.2",
+    "tailwind-merge": "^1.14.0"
+  },
+  "devDependencies": {
+    "@next/eslint-plugin-next": "^15.3.0",
+    "@types/node": "20.2.5",
+    "@types/react": "18.2.8",
+    "@types/react-dom": "18.2.4",
+    "@typescript-eslint/eslint-plugin": "^7.6.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "autoprefixer": "^10.4.14",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "13.4.4",
+    "eslint-plugin-react": "^7.37.5",
+    "postcss": "^8.4.24",
+    "tailwindcss": "^3.3.2",
+    "typescript": "^5.8.3"
+  }
+}

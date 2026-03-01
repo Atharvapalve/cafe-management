@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-playfair: var(--font-playfair);
+  --font-poppins: var(--font-poppins);
+
+  /* Coffee Theme Colors */
+  --coffee-dark: #5D4037;
+  --coffee-medium: #8D6E63;
+  --coffee-light: #BCAAA4;
+  --coffee-lightest: #D7CCC8;
+  --coffee-cream: #EFEBE9;
+  --coffee-accent: #3E2723;
+  
+  /* Background image for pages */
+  --coffee-bg-opacity: 0.6;
+  --coffee-bg-blur: 3px;
+}
+
+/* Basic styles */
+html,
+body {
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+/* Global coffee styling helpers */
+.coffee-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.glass-effect {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--coffee-light);
+  border-radius: 1rem;
+}
+
+.coffee-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  background-color: var(--coffee-light);
+  color: var(--coffee-accent);
+}
+
+@layer base {
+  body {
+    @apply antialiased text-[#5D4037];
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair font-bold;
+  }
+
+  p, span, a, button, input, select, textarea {
+    @apply font-poppins;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-sm border border-[#BCAAA4];
+  }
+
+  .coffee-card {
+    @apply bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300;
+  }
+
+  .coffee-input {
+    @apply pl-4 pr-4 py-2 w-full rounded-lg border-2 border-[#BCAAA4] focus:border-[#8D6E63] focus:ring-[#8D6E63] text-[#5D4037] placeholder-[#A1887F];
+  }
+
+  .coffee-button {
+    @apply px-6 py-2 rounded-lg bg-[#5D4037] hover:bg-[#8D6E63] text-white transition-colors duration-200 disabled:bg-[#D7CCC8] disabled:text-[#5D4037] disabled:cursor-not-allowed;
+  }
+
+  .coffee-button-outline {
+    @apply px-6 py-2 rounded-lg border-2 border-[#5D4037] text-[#5D4037] hover:bg-[#5D4037] hover:text-white transition-colors duration-200;
+  }
+
+  .coffee-link {
+    @apply text-[#8D6E63] hover:text-[#5D4037] transition-colors duration-200 underline-offset-4 hover:underline;
+  }
+
+  .coffee-badge {
+    @apply px-3 py-1 rounded-full text-sm font-medium bg-[#D7CCC8] text-[#5D4037];
+  }
+
+  .coffee-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--coffee-lightest);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--coffee-medium);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--coffee-dark);
+}
